@@ -14,8 +14,8 @@ TagManager:
   - Background
   - Paddles
   - Balls
-  - 
-  - 
+  - PaddleWalls
+  - BallWalls
   - 
   - 
   - 
